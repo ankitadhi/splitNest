@@ -1,0 +1,65 @@
+# === Python / Backend ===
+env/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+*.db
+*.sqlite3
+splitnest.db
+backend/.env
+backend/*.db
+backend/__pycache__/
+backend/**/__pycache__/
+
+# === Node / Frontend ===
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/tsconfig.tsbuildinfo
+
+# === IDE / Editor ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# === OS ===
+.DS_Store
+Desktop.ini
+ehthumbs.db
+
+# === Environment / Secrets ===
+.env
+.env.local
+.env.example
+.env.production
+*.pem
+*.key
+
+# === Logs ===
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# === Misc ===
+.agents/
+*.bak
+*.tmp
+
+roadmap.md
+splitnest-improvement-plan.md
+activity.md
+phase0-completion.md
